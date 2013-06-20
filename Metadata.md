@@ -1,0 +1,1 @@
+Each node should potentially have a metadata object associated with it, so that defined and arbitrary information can be stored associated with it.
