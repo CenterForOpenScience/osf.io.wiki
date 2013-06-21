@@ -24,6 +24,8 @@ Join the [OSF Dev mailing list](https://groups.google.com/forum/?fromgroups#!for
 
 ### Scholarly - An open repository of academic citation data
 
+* [**Overview**](http://hairycode.files.wordpress.com/2013/06/scholaryscipy2013poster2.pdf)
+
 * [**Cite Bin**](https://github.com/hrybacki/crowd-scholar/wiki/Citebin-SciPy-Projects) - A web interface for manually entering or pasting citation information and references.
 
 * [**Citelet**](https://github.com/jmcarp/citelet/wiki/Citelet-SciPy-Projects) - A browser extension and bookmarklet which allows users to automatically submit citation meta-data while reading scholarly articles online.
