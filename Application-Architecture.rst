@@ -75,7 +75,8 @@ Github repo.
 ``/site/``
 ----------
 
-Code that is specific to the OSF should be here, and every effort should be made to make this as minimal and clean as possible.
+Code that is specific to the OSF should be here, and every effort should be
+made to make this as minimal and clean as possible.
 
 ======================= =============================================
 File                    Contains
@@ -111,9 +112,32 @@ File                    Contains
                         and a Flask Blueprint defined.
 ======================= =======================================================
 
+Objects:
+
+* ``Project``
+
+    * Top-level object - has no ancestors.
+    * Has a category attribute, which is always "project"
+
+* ``Registration``
+
+    * Is a project, but read-only
+    * Has a category attribute, which is always "registration"
+    * For implementation, is a subclass of ``Project`` - with all methods that
+      would modify the object overwritten to raise an exception.
+
+* ``Component``
+
+    * Child of a ``Project``
+    * Has access permissions. In the future, should be able to have its own
+      permission set, or inherit from its parent.
+    * Has a user-defined category attribute
+
 
 ``/site/projects/components/``
 ------------------------------
+
+
 
 ======================= =======================================================
 File                    Contains
