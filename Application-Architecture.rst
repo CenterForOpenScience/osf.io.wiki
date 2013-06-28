@@ -99,20 +99,20 @@ File                    Contains
 ======================= =======================================================
 
 
-``/site/projects/``
+``/site/components/``
 -------------------
 
 ======================= =======================================================
 File                    Contains
 ======================= =======================================================
-``__init__.py``         Implements ``Project``, a subclass of ``Node``
+``__init__.py``         Wires up routes to Flask Blueprint object.
 ``views.py``            Views for use with the ``Project`` model. These include
                         the project dashboard, add project page, etc. Views
                         relating to components should be imported here as well,
                         and a Flask Blueprint defined.
+``models.py``           Includes ``Project``, ``Registration`` and
+                        ``Component`` - plus their parent class, ``Node``.
 ======================= =======================================================
-
-Objects:
 
 * ``Project``
 
@@ -121,9 +121,9 @@ Objects:
 
 * ``Registration``
 
-    * Is a project, but read-only
+    * Is Read-only
     * Has a category attribute, which is always "registration"
-    * For implementation, is a subclass of ``Project`` - with all methods that
+    * For implementation, is a subclass of ``Node`` - with all methods that
       would modify the object overwritten to raise an exception.
 
 * ``Component``
@@ -133,25 +133,27 @@ Objects:
       permission set, or inherit from its parent.
     * Has a user-defined category attribute
 
-
-``/site/projects/components/``
-------------------------------
-
-
+``/site/components/pieces/``
 
 ======================= =======================================================
 File                    Contains
 ======================= =======================================================
-``__init__.py``         Simple nodes with only default functionality are
-                        defined here.
-``models.py``           Defines models used as components - children of
-                        projects (or of other components). Examples: File, Log,
-                        WikiPage
+``__init__.py``
+``models.py``           Defines models used as children of components.
+                        Examples: File, Log, WikiPage
 ``views.py``            Views exposable to select or act upon components. URL
                         routes *do not* go here.
 ======================= =======================================================
 
-``/site/projects/templates/``
+While there are models and views here, they depend upon other objects for
+semantic context. A ``Log``, by itself, is meaningless - what was the logged
+event referencing?
+
+Because of this, there is no routing at this level. Instead, the views exposed
+here should be routed at the level of the objects they reference.
+
+
+``/site/components/templates/``
 -----------------------------
 
 `Partial` templates to render projects and components. These should be able to
