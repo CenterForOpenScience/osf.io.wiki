@@ -1,0 +1,6 @@
+Overview
+========
+
+When a developer takes on one or more issues, they must fork the OSF repository to their own Github account. Each issue must be a separate branch, named referencing the issue - e.g., ``issue-88``.
+
+We should have a staging server, accessible at http://staging.openscienceframework.org/.
