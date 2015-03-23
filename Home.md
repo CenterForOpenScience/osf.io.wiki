@@ -15,7 +15,7 @@ We encourage feedback from the entire community through Github Issues. This is u
 
 ### IRC
 
-All participants are encouraged to join us in IRC - #openscienceframework on Freenode. If you don't have an IRC client installed, [Freenode's webclient](http://webchat.freenode.net/) works well.
+All participants are encouraged to join us in IRC - #cos on Freenode. If you don't have an IRC client installed, [Freenode's webclient](http://webchat.freenode.net/) works well.
 
 ### Mailing List
 
