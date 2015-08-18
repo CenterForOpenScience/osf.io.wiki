@@ -1,6 +1,3 @@
-
-## SciPy 2013
-
 ## Goal
 
 The Open Science Framework is designed as a series of modular components, each of which should be a project unto itself. This ensures that our efforts are re-usable, by ourselves and by others.
