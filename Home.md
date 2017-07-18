@@ -53,5 +53,5 @@ The [repository is here](https://github.com/OpenScienceFramework/gitsubprocess),
 ### git-cloud-storage
 Links:
 
-###Open Science Framework
+### Open Science Framework
 * [Development Roadmap](wiki/Development-Roadmap)
